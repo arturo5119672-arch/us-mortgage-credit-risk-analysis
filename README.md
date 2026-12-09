@@ -1,2 +1,82 @@
 # us-mortgage-credit-risk-analysis
 Mortgage credit risk analysis of 222,383 U.S. loans representing $66.8 billion in original loan balances, using Python, statistical analysis, and borrower risk segmentation.
+# US Mortgage Credit Risk Analysis
+
+## About the Project
+
+I started this project to learn more about credit risk in the banking and mortgage industry while improving my Python and data analysis skills.
+
+Using Freddie Mac's Single-Family Loan-Level Dataset, I am exploring how credit scores, debt-to-income ratios (DTI), and other loan characteristics relate to mortgage delinquency.
+
+My goal is to understand how different borrower characteristics can help identify higher-risk loan segments.
+
+## Dataset Overview
+
+The project uses mortgage origination and performance data from the fourth quarter of 2022.
+
+| Metric | Value |
+|---|---:|
+| Total loans | 222,383 |
+| Total original loan balance | $66.8 billion |
+| Average loan amount | $300,394.51 |
+| Seriously delinquent loans | 8,264 |
+| Serious delinquency rate | 3.72% |
+
+**Data source:** [Freddie Mac Single-Family Loan-Level Dataset](https://www.freddiemac.com/research/datasets/sf-loanlevel-dataset)
+
+## Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+
+## What I Have Done So Far
+
+- Cleaned and prepared the original datasets.
+- Combined loan origination and performance data.
+- Checked for missing values and duplicate loan IDs.
+- Created a variable to identify serious delinquency.
+- Grouped loans by credit score and debt-to-income ratio.
+- Created visualizations and a risk matrix to compare different borrower segments.
+
+For this analysis, serious delinquency refers to loans that reached 90 or more days of delinquency during the observed period.
+
+## Key Findings
+
+As expected, loans with lower credit scores generally showed higher delinquency rates. Higher DTI ratios were also associated with higher delinquency rates across most credit score groups.
+
+One result I found particularly interesting was that borrowers with Very Good credit scores and a DTI between 43% and 50% had a delinquency rate of 2.68%, while borrowers with Good credit scores and a DTI between 0% and 20% had a similar rate of 2.61%.
+
+This made me interested in exploring how different risk factors interact rather than looking at credit scores alone.
+
+## Limitations
+
+- The analysis currently covers only one quarterly loan cohort.
+- Some borrower segments have very few observations.
+- Some loans have missing credit score or DTI values.
+- Loan performance observation periods may vary.
+- The handling of special performance status codes still needs further review.
+- Serious delinquency does not necessarily mean default or financial loss.
+- The results show associations, not causation.
+
+## Next Steps
+
+- [x] Data cleaning and preparation
+- [x] Credit score analysis
+- [x] Debt-to-income analysis
+- [x] Combined credit risk matrix
+- [ ] Loan-to-value (LTV) analysis
+- [ ] Financial risk concentration analysis
+- [ ] Loan performance over time
+- [ ] Logistic regression and predictive modeling
+- [ ] Tableau dashboard
+- [ ] Final conclusions and recommendations
+
+## Project Status
+
+This is an ongoing personal portfolio project. I will continue adding new analyses, visualizations, and findings as I develop my skills in data analytics and credit risk.
+
+The original and processed loan-level datasets are not included in this repository.
