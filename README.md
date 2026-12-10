@@ -51,7 +51,44 @@ As expected, loans with lower credit scores generally showed higher delinquency 
 One result I found particularly interesting was that borrowers with Very Good credit scores and a DTI between 43% and 50% had a delinquency rate of 2.68%, while borrowers with Good credit scores and a DTI between 0% and 20% had a similar rate of 2.61%.
 
 This made me interested in exploring how different risk factors interact rather than looking at credit scores alone.
+## Visualizations
 
+### 1. Serious Delinquency by Credit Score
+
+![Credit Score Risk](visualizations/credit_score_risk.png)
+
+As expected, lower credit scores are associated with
+higher serious delinquency rates. This provides a
+starting point for exploring other risk factors.
+
+### 2. Serious Delinquency by Debt-to-Income Ratio
+
+![DTI Risk](visualizations/dti_risk.png)
+
+The results show that borrowers with higher DTI ratios
+generally have higher serious delinquency rates.
+
+### 3. Combined Credit Risk Matrix
+
+![Credit Risk Matrix](visualizations/credit_risk_matrix.png)
+
+This heatmap combines credit score and DTI to compare
+risk across different borrower groups.
+
+One interesting observation is that a higher credit
+score does not always translate into a lower observed
+delinquency rate when debt burden is also considered.
+
+### Notes
+
+- Serious delinquency refers to loans that reached
+  90 or more days of delinquency during the observed
+  period.
+- Segments with small sample sizes should be
+  interpreted with caution.
+- Source: Freddie Mac Single-Family Loan-Level
+  Dataset, Q4 2022 origination cohort.
+  
 ## Limitations
 
 - The analysis currently covers only one quarterly loan cohort.
