@@ -81,6 +81,43 @@ delinquency rate when debt burden is also considered.
 
 ### Notes
 
+### 4. Loan-to-Value (LTV) Analysis
+
+![LTV Risk](visualizations/ltv_risk.png)
+
+I initially expected delinquency rates to increase
+consistently with higher LTV ratios. However, the
+60–70% LTV group showed a higher delinquency rate
+(4.18%) than the 70–80% group (2.95%).
+
+This unexpected result led me to investigate other
+loan characteristics.
+
+### 5. Investigating the Impact of Loan Purpose
+
+![LTV Standardization](visualizations/ltv_standardization.png)
+
+I found that cash-out refinancing represented 33.22%
+of loans in the 60–70% LTV group, compared to only
+13.23% in the 70–80% group.
+
+To better understand this difference, I used direct
+standardization to compare both groups using the
+same distribution of loan purposes.
+
+| Metric | Before Adjustment | After Adjustment |
+|---|---:|---:|
+| 60–70% LTV | 4.176% | 3.274% |
+| 70–80% LTV | 2.948% | 3.169% |
+| Delinquency Gap | 1.228 pp | 0.105 pp |
+
+The observed delinquency gap decreased by **91.48%**
+after adjusting for loan purpose.
+
+This finding highlights the importance of considering
+loan characteristics when comparing mortgage risk
+across different LTV segments.
+
 - Serious delinquency refers to loans that reached
   90 or more days of delinquency during the observed
   period.
@@ -105,12 +142,17 @@ delinquency rate when debt burden is also considered.
 - [x] Credit score analysis
 - [x] Debt-to-income analysis
 - [x] Combined credit risk matrix
-- [ ] Loan-to-value (LTV) analysis
+- [x] Loan-to-value (LTV) analysis
+- [x] Loan purpose analysis
+- [x] Direct standardization by loan purpose
 - [ ] Financial risk concentration analysis
-- [ ] Loan performance over time
+- [ ] Hidden risk among high-credit-score borrowers
+- [ ] Combined analysis of Credit Score, DTI, and LTV
+- [ ] Loan performance and delinquency trends over time
+- [ ] Credit risk policy simulation
 - [ ] Logistic regression and predictive modeling
-- [ ] Tableau dashboard
-- [ ] Final conclusions and recommendations
+- [ ] Interactive Tableau dashboard
+- [ ] Final conclusions and business recommendations
 
 ## Project Status
 
